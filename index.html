@@ -55,48 +55,30 @@
 
             <h2>Latest Opportunities</h2>
 
-            <div class="cards">
+            <!-- Search Input -->
+                <input type="text"
+                id="search-input"
+                placeholder="Search by job title or comapny..."
+                >
 
-                <article class="card">
+                <!-- Cateory filter -->
+                <select id="category-filter">
+                    <option value="All">All Opportunities</option>
+                    <option value="Internship">Internships</option>
+                    <option value="Job">Jobs</option>
 
-                    <h3>Frontend Developer</h3>
+                </select>
 
-                    <p>ABC Technologies</p>
+                <button type="button" id="favorites-toggle">Show Favourites</button>
 
-                    <p>Skills:HTML, CSS, JavaScript</p>
+            <div class="cards" id="opportunity-list"></div>
+             <!-- Javascript will add opportunity cards here -->
+                
+               <!-- Message when no results are found -->
+             <p id="no-results" hidden>No opportuities found.</p>
 
-                    <button>View Details</button>
+             </section>
 
-                </article>
-
-                <article class="card">
-
-                    <h3>Python Developer</h3>
-
-                    <p>TechSolutions</p>
-
-                    <p>Skills:python, Django</p>
-
-                    <button>View Details</button>
-
-                </article>
-
-                <article class="card">
-
-                    <h3>MERN Stack Intern</h3>
-
-                    <p>Innovative Labs</p>
-
-                    <p>Skills:React, Node.js, MongoDB</p>
-
-                    <button>View Details</button>
-
-                </article>
-                         
-
-            </div>
-
-         </section>
 
          <section class="features">
 
@@ -140,7 +122,7 @@
 
             <h2>Join CampusConnect</h2>
 
-            <form >
+            <form id="register-form">
 
                 <label for="name">Full Name</label>
                 <input type="text" id="name" placeholder="Enter your name" required>
@@ -167,19 +149,19 @@
 
 
             </form>
-
+                <p id="form-message"></p>
 
          </section>
     
     </main>
-
+        
     <!-- Footer -->
      <footer>
 
         <p>&copy; 2026 CampusConnect. All rights reserved.</p>
 
      </footer>
-
+        <script src="script.js"></script>
 </body>
 
 </html>
